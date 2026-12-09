@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "0.14.4-snl-clip-fix",
+  "versionCode": 26,
+  "versionName": "0.14.5-loading-fix",
   "apkUrl": "https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames.apk",
-  "sha256": "3d7647ddecf269ad5b0adcccd1eb128456414bc148f5fbfbd46934c469f7a058",
-  "notes": "Snakes & Ladders board fix: the board page no longer uses a fixed full-height clipped container, which froze as a thin strip on some phones and hid the whole board. Board, turn banner and dice bar now always show."
+  "sha256": "f4dcdafa3c799c3e71f67bfc3d3f0da5f690e874a878321617846bf5a830b331",
+  "notes": "Loading speed fix: Friends, Messages and Games screens now open instantly from data kept ready in the background, and chat lists load profiles in parallel. No more long spinner on every tap."
 }
