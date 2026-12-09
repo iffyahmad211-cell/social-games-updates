@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.14.3-snl-board-layout",
+  "versionCode": 25,
+  "versionName": "0.14.4-snl-clip-fix",
   "apkUrl": "https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames.apk",
-  "sha256": "d9fb0d235fd50804a274665575d94d9fe7b9ed89662d64addd584c1b2ea2788b",
-  "notes": "Snakes & Ladders: board fully visible on older phones (plain layout, fixed pixel size) + new Layout 3 — turn banner on top, board in the middle, dice bar at the bottom, all centered."
+  "sha256": "3d7647ddecf269ad5b0adcccd1eb128456414bc148f5fbfbd46934c469f7a058",
+  "notes": "Snakes & Ladders board fix: the board page no longer uses a fixed full-height clipped container, which froze as a thin strip on some phones and hid the whole board. Board, turn banner and dice bar now always show."
 }
