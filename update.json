@@ -1,1 +1,7 @@
-{"apkUrl":"https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames.apk","notes":"Fixes the Snakes & Ladders board not showing on some phones (the board now sizes correctly on older Android WebViews).","sha256":"0b2f99e8e4e714ac4e48daf1189c9d3d35b728690581ce4a0dc18064fa53d25e","versionCode":22,"versionName":"0.14.2-snl-board-fix"}
+{
+  "versionCode": 23,
+  "versionName": "0.14.3-snl-board-layout",
+  "apkUrl": "https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames.apk",
+  "sha256": "d9fb0d235fd50804a274665575d94d9fe7b9ed89662d64addd584c1b2ea2788b",
+  "notes": "Snakes & Ladders: board fully visible on older phones (plain layout, fixed pixel size) + new Layout 3 — turn banner on top, board in the middle, dice bar at the bottom, all centered."
+}
