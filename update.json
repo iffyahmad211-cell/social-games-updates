@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.14.5-loading-fix",
-  "apkUrl": "https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames.apk",
-  "sha256": "f4dcdafa3c799c3e71f67bfc3d3f0da5f690e874a878321617846bf5a830b331",
-  "notes": "Loading speed fix: Friends, Messages and Games screens now open instantly from data kept ready in the background, and chat lists load profiles in parallel. No more long spinner on every tap."
+  "versionCode": 29,
+  "versionName": "0.17.0-leaderboards",
+  "apkUrl": "https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames-v0.17.0.apk",
+  "sha256": "0d275d665fa12b7d8ec9632840d2c7fb5715e53e36661a74bb5a2b8821e8712c",
+  "notes": "New: block/report/delete account, group chat, leaderboards and notifications."
 }
