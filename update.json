@@ -1,7 +1,1 @@
-{
-  "versionCode": 29,
-  "versionName": "0.17.0-leaderboards",
-  "apkUrl": "https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames-v0.17.0.apk",
-  "sha256": "0d275d665fa12b7d8ec9632840d2c7fb5715e53e36661a74bb5a2b8821e8712c",
-  "notes": "New: block/report/delete account, group chat, leaderboards and notifications."
-}
+{"apkUrl":"https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames-v0.18.0.apk","notes":"New game: Connect Four — play vs bot (3 levels) or challenge a friend. Wins count on the leaderboard.","sha256":"886333e5263a6af886a943384cd3f4d50904f1f0c5fd0d1317b6972f1e521cb0","versionCode":30,"versionName":"0.18.0-connectfour"}
