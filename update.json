@@ -1,7 +1,1 @@
-{
-  "versionCode": 38,
-  "versionName": "0.24.2",
-  "apkUrl": "https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames-v0.24.2.apk",
-  "sha256": "8b82ac14b2dac0989dd547c7b71adb4fba12e5a1c08912fbfccc1581b0bf4e0b",
-  "notes": "Owner Panel tab, My Collection, back button fix"
-}
+{"versionCode":39,"versionName":"0.24.3","apkUrl":"https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames-v0.24.3.apk","sha256":"a0fb918b16599a00655ca51c232c03744ed670b54d889345e1422c299cfd3a58","notes":"Settings screens, special player ID (owner ID 1), bold icons, Change Name dialog."}
