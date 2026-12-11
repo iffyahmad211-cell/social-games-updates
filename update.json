@@ -1,1 +1,7 @@
-{"apkUrl":"https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames-v0.24.1.apk","notes":"Owner infinity balances, color fix, quest text, Add Friend and invite link windows, friend requests sent and received, NEWS sections, owner-only rooms, player profile card and owner ban actions.","sha256":"9e3e8e235374e370b8e56dd9d27cc6d5c09b7d78691c3ad25b04d71a6c47e35c","versionCode":37,"versionName":"0.24.1"}
+{
+  "versionCode": 38,
+  "versionName": "0.24.2",
+  "apkUrl": "https://raw.githubusercontent.com/iffyahmad211-cell/social-games-updates/main/SocialGames-v0.24.2.apk",
+  "sha256": "8b82ac14b2dac0989dd547c7b71adb4fba12e5a1c08912fbfccc1581b0bf4e0b",
+  "notes": "Owner Panel tab, My Collection, back button fix"
+}
